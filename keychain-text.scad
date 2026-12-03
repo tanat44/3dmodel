@@ -10,6 +10,12 @@ module round_rect(width, height, thickness, radius){
     square([width - 2 * radius, height - 2 * radius], center = true);
 }
 
+module round_rect_chamfer(width, height, thickness, radius, chamfer){
+    linear_extrude(thickness)
+    offset(r = radius)
+    square([width - 2 * radius, height - 2 * radius], center = true);
+}
+
 // TEXT
 
 function calculate_width(my_text = "สวัสดี") =
